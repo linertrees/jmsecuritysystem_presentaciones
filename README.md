@@ -1,6 +1,6 @@
 # JM Security System · Presentaciones
 
-Presentaciones comerciales de JM Security System S.R.L. (Grupo Joseda). Cada presentación se trabaja primero en HTML para fijar estilo, colores y textos, y luego se exporta a PDF.
+Presentaciones comerciales de JM Security System S.R.L. (Grupo Joseda). Cada presentación se trabaja y se revisa en HTML. El PDF se exporta solo cuando la versión está aprobada.
 
 ## JMSS × ALUVISION · Strategic Partnership Proposal
 
@@ -55,11 +55,10 @@ Basada en el Brand Book 2026 de Grupo Joseda.
 
 ### Archivos
 
-- `JMSS_ALUVISION/JMSS_ALUVISION.html`: la presentación, autocontenida (fuentes, logos y fotos embebidos).
-- `JMSS_ALUVISION/JMSS_ALUVISION.pdf`: exportación a PDF, una lámina por página.
+- `JMSS_ALUVISION/index.html`: la presentación, autocontenida (fuentes, logos y fotos embebidos).
 - `JMSS_ALUVISION/assets/`: logos en SVG y fotos usadas.
 
 ### Cómo verla y exportarla
 
-1. Abrir el archivo HTML en Google Chrome.
-2. Para el PDF: `Ctrl + P` → Guardar como PDF, sin márgenes y con gráficos de fondo activados. Cada lámina sale en una página 16:9.
+1. Descargar `JMSS_ALUVISION/index.html` y abrirlo en Google Chrome. Las láminas se ajustan al ancho de la ventana.
+2. Cuando la versión esté aprobada, el PDF sale con `Ctrl + P` → Guardar como PDF, sin márgenes y con gráficos de fondo activados. Cada lámina sale en una página 16:9.
