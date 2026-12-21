@@ -2,17 +2,17 @@
 
 Presentaciones comerciales de JM Security System S.R.L. (Grupo Joseda). Cada presentación se trabaja y se revisa en HTML. El PDF se exporta solo cuando la versión está aprobada.
 
-## JMSS × ALUVISION · Strategic Partnership Proposal
+## Grupo Joseda & ALUVISION · Strategic Partnership Proposal
 
 Propuesta de alianza estratégica para la distribución exclusiva de ALUVISION en República Dominicana. ALUVISION es un fabricante belga de sistemas modulares para exhibiciones, eventos y retail (sede en Deinze, Bélgica). La presentación está en inglés porque va dirigida a ALUVISION.
 
-**Contenido base:** la presentación «JMSS × ALUVISION Partnership Proposal» y el documento «JMSS_ALUVISION_Partnership_Proposal_v2».
+**Contenido base:** la presentación «Grupo Joseda & ALUVISION Partnership Proposal» y el documento «JMSS_ALUVISION_Partnership_Proposal_v2».
 
 ### Estructura
 
 | # | Lámina | Contenido |
 |---|--------|-----------|
-| 01 | Portada | JMSS × ALUVISION, propuesta de distribución exclusiva en República Dominicana |
+| 01 | Portada | Grupo Joseda & ALUVISION, propuesta de distribución exclusiva en República Dominicana |
 | 02 | Executive summary | Quiénes somos, qué proponemos y por qué funciona |
 | 03 | Capítulo 01 · About us | Separador |
 | 04 | Grupo Joseda | Las cinco empresas del grupo |
